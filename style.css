@@ -42,3 +42,17 @@ th, td {
 table{
     border-collapse: collapse;
 }
+
+@media(max-width: 500px){
+     h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    section{
+        padding: 12px;
+    }
+}
