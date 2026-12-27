@@ -56,3 +56,25 @@ table{
         padding: 12px;
     }
 }
+
+.cards{
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.card{
+    flex: 1 1 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0 ,0, 0 ,0.1);
+}
+
+.card h4,p{
+    padding-left: 16px;
+}
+
+.card:hover{
+box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+transform: translateY(-4px);
+}
