@@ -58,13 +58,12 @@ table{
 }
 
 .cards{
-    display: flex;
+    display: grid;
     gap: 16px;
-    flex-wrap: wrap;
-    justify-content: space-around;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
 }
+
 .card{
-    flex: 1 1 220px;
     border: 1px solid #ccc;
     border-radius: 8px;
     box-shadow: 0 2px 6px rgba(0 ,0, 0 ,0.1);
@@ -77,4 +76,5 @@ table{
 .card:hover{
 box-shadow: 0 6px 14px rgba(0,0,0,0.5);
 transform: translateY(-4px);
+transition: transform 0.2s, box-shadow 0.2s;
 }
