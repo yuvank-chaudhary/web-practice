@@ -30,10 +30,13 @@ body{
 }
 
 input[type="text"], input[type="email"], select, textarea {
+    display: block;
     padding: 8px;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-family: inherit;
+    margin-bottom: 0px;
+    width: 90%;
 }
 
 textarea {
@@ -47,15 +50,18 @@ button{
     border: 0px;
     box-sizing: border-box;
     border-radius: 5px;
-    font-size: 1.5rem;
     cursor: pointer;
     width: 100%;
     background-color: navy;
     color: #fff;
+    font-family: inherit;
+    font-size: 18px;
+    padding: 10px 0px 10px ;
 }
 
 button:hover{
     background-color: #1d4ed8;
+
 }
 
 a{
