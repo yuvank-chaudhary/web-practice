@@ -31,6 +31,7 @@ img{
     border: 2px solid navy;
     border-radius: 8px;
     margin: 0 auto;
+    margin-bottom: 10px;
 }
 table , th, td{
     border:1px solid #ccc;
